@@ -1,0 +1,12 @@
+**/node_modules/
+**/dist/
+**/target/
+**/.env
+**/.env.local
+**/.env.*.local
+.vercel/
+*.class
+
+**/data/
+**/worker-config.json
+**/__pycache__/

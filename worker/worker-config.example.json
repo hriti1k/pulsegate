@@ -1,0 +1,18 @@
+{
+  "apiBase": "http://localhost:8080",
+  "projectId": "00000000-0000-0000-0000-000000000000",
+  "repository": "YOUR-OWNER/YOUR-REPO",
+  "localRepository": "D:/my project/your-authorized-repo",
+  "testTimeoutSeconds": 300,
+  "rules": [
+    {
+      "alertType": "ERROR_BURST",
+      "endpoint": "/api/names",
+      "filePath": "src/main/java/com/example/NameFormatter.java",
+      "before": "return value.trim();",
+      "after": "return value == null ? \"\" : value.trim();",
+      "testCommand": ["mvn", "test"],
+      "allowAutomatic": false
+    }
+  ]
+}

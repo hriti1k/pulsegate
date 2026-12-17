@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "PulseGate Backend (Instant Demo - Zero DB Setup)",
+      "request": "launch",
+      "mainClass": "com.pulsegate.PulseGateApplication",
+      "projectName": "pulsegate",
+      "args": "--spring.profiles.active=demo",
+      "env": {
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}"
+      }
+    },
+    {
+      "type": "java",
+      "name": "PulseGate Backend (PostgreSQL + Redis)",
+      "request": "launch",
+      "mainClass": "com.pulsegate.PulseGateApplication",
+      "projectName": "pulsegate",
+      "env": {
+        "GEMINI_API_KEY": "${env:GEMINI_API_KEY}"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Run Full-Stack PulseGate (Demo Mode)",
+      "configurations": [
+        "PulseGate Backend (Instant Demo - Zero DB Setup)"
+      ],
+      "preLaunchTask": "Frontend: Start Vite Dev Server"
+    }
+  ]
+}
